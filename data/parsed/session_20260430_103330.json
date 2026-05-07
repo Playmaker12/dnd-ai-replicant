@@ -1,0 +1,21 @@
+{
+  "source_file": "exported_session_20260430_103326.txt",
+  "parsed_at": "2026-04-30T10:33:30.493520",
+  "total_utterances": 2,
+  "speakers": [
+    "DM",
+    "Kael"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You find a mysterious gemstone on the ground"
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "I bend down to examine the gemstone, my hand instinctively reaching for the hilt of my longsword. What kind of trickery is this? Is it a cursed thing or something of value? I give it a good look, trying to sense if it's worth keeping or leaving behind."
+    }
+  ]
+}

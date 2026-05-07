@@ -1,0 +1,61 @@
+{
+  "source_file": "session_001.txt",
+  "parsed_at": "2026-04-29T15:17:57.244774",
+  "total_utterances": 10,
+  "speakers": [
+    "Aria",
+    "DM"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You arrive at the gates of Neverwinter. The city guard eyes you suspiciously."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I smile warmly and show my guild medallion."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "The guard relaxes slightly. He asks your business in the city."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I tell him we are scholars seeking the archive in the merchant district."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "He waves you through but warns you to stay out of trouble."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I thank him and slip him a gold coin as we pass."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Roll Persuasion."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I rolled a 14 plus my modifier, so 19 total."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "He pockets the coin and gives you a nod. You are inside the city."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I immediately look for a place to gather information. A tavern, perhaps."
+    }
+  ]
+}

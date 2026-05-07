@@ -1,0 +1,188 @@
+{
+  "source_file": "kael_sheet.pdf",
+  "parsed_at": "2026-05-01T11:29:59.705397",
+  "name": "Kael",
+  "class": "Fighter",
+  "level": 3,
+  "species": "Human",
+  "background": "Soldier",
+  "alignment": "Chaotic Good",
+  "player_name": null,
+  "ability_scores": {
+    "Strength": 16,
+    "Dexterity": 15,
+    "Constitution": 16,
+    "Intelligence": 11,
+    "Wisdom": 10,
+    "Charisma": 13
+  },
+  "saving_throws": {},
+  "skills": [
+    {
+      "name": "Acrobatics",
+      "modifier": 2,
+      "ability": "DEX"
+    },
+    {
+      "name": "Animal Handling",
+      "modifier": 0,
+      "ability": "WIS"
+    },
+    {
+      "name": "Arcana",
+      "modifier": 0,
+      "ability": "INT"
+    },
+    {
+      "name": "Athletics",
+      "modifier": 1,
+      "ability": "STR"
+    },
+    {
+      "name": "Deception",
+      "modifier": 2,
+      "ability": "CHA"
+    },
+    {
+      "name": "History",
+      "modifier": 0,
+      "ability": "INT"
+    },
+    {
+      "name": "Insight",
+      "modifier": 0,
+      "ability": "WIS"
+    },
+    {
+      "name": "Intimidation",
+      "modifier": 1,
+      "ability": "CHA"
+    },
+    {
+      "name": "Investigation",
+      "modifier": 0,
+      "ability": "INT"
+    },
+    {
+      "name": "Medicine",
+      "modifier": 0,
+      "ability": "WIS"
+    },
+    {
+      "name": "Nature",
+      "modifier": 0,
+      "ability": "INT"
+    },
+    {
+      "name": "Perception",
+      "modifier": 0,
+      "ability": "WIS"
+    },
+    {
+      "name": "Performance",
+      "modifier": 0,
+      "ability": "CHA"
+    },
+    {
+      "name": "Persuasion",
+      "modifier": 0,
+      "ability": "CHA"
+    },
+    {
+      "name": "Religion",
+      "modifier": 1,
+      "ability": "INT"
+    },
+    {
+      "name": "Sleight of Hand",
+      "modifier": 1,
+      "ability": "DEX"
+    },
+    {
+      "name": "Stealth",
+      "modifier": 0,
+      "ability": "DEX"
+    },
+    {
+      "name": "Survival",
+      "modifier": 2,
+      "ability": "WIS"
+    }
+  ],
+  "max_hp": 31,
+  "current_hp": 31,
+  "armor_class": 12,
+  "initiative": null,
+  "speed": "30 ft.",
+  "hit_dice": "3d10",
+  "proficiency_bonus": 2,
+  "attacks": [
+    {
+      "name": "Unarmed Strike",
+      "hit": "+5",
+      "damage": "4 Bludgeoning"
+    }
+  ],
+  "features_and_traits": [
+    "Hit Points",
+    "Proficiencies",
+    "Fighting Style",
+    "Second Wind",
+    "Action Surge",
+    "Martial Archetype",
+    "Ability Score Increase",
+    "Languages"
+  ],
+  "equipment": [
+    "Shield",
+    "Chain Mail",
+    "Longsword"
+  ],
+  "personality_traits": "Brash and Confident",
+  "ideals": "Glory in battle",
+  "bonds": "My reputation",
+  "flaws": "Reckless and impatient.",
+  "backstory": "A hot-headed soldier looking for a fight.",
+  "proficiencies": [
+    "Heavy Armor",
+    "Light Armor",
+    "Medium Armor",
+    "Shields",
+    "Martial Weapons",
+    "Simple Weapons",
+    "Vehicles (Land)"
+  ],
+  "languages": [
+    "Common"
+  ],
+  "inventory": {
+    "items": [
+      {
+        "name": "Shield",
+        "qty": 1,
+        "weight": 6.0,
+        "notes": ""
+      },
+      {
+        "name": "Chain Mail",
+        "qty": 1,
+        "weight": 55.0,
+        "notes": ""
+      },
+      {
+        "name": "Longsword",
+        "qty": 1,
+        "weight": 3.0,
+        "notes": ""
+      }
+    ],
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    },
+    "attunement": []
+  }
+}

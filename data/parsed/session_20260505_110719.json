@@ -1,0 +1,21 @@
+{
+  "source_file": "exported_session_20260505_110716.txt",
+  "parsed_at": "2026-05-05T11:07:19.869682",
+  "total_utterances": 2,
+  "speakers": [
+    "Aria",
+    "DM"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "hello"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "\"Greetings, noble one,\" I say with a charming smile, extending my hand in a gesture of friendship and diplomacy. \"I am Aria, a half-elf rogue with a penchant for uncovering secrets and unraveling mysteries. I've come seeking... well, let's just say opportunities to put my skills to good use.\""
+    }
+  ]
+}

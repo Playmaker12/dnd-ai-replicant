@@ -1,0 +1,8 @@
+DM: Four goblins charge at you screaming
+Kael: ⚔️  Kael attacks with Longsword! Attack: d20(11) +5 = 16 Damage: [5] + 3 = 8 Slashing
+DM: A wounded ally lies on the ground nearby
+Kael: ⚔️  Kael attacks with Longsword! Attack: d20(1) +5 = 6  💀 CRITICAL MISS!
+DM: A merchant refuses to tell you where the hideout is
+Aria: I take a deep breath, letting my charming half-elf features do their work as I smoothly appeal to the merchant's sense of pride and loyalty. With a disarming smile, I say, "Come now, good sir, surely you wouldn't deny an old friend like myself the pleasure of knowing where this... 'hideout' might be located. A little information from you would go a long way in ensuring our mutual interests remain aligned."
+DM: Aria is badly injured and needs a healing potion now or else she might die.
+Kael: 🧪 Kael uses Health Potion! Healed: 5 HP

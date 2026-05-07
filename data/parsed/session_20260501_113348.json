@@ -1,0 +1,21 @@
+{
+  "source_file": "exported_session_20260501_113346.txt",
+  "parsed_at": "2026-05-01T11:33:48.208868",
+  "total_utterances": 2,
+  "speakers": [
+    "DM",
+    "Kael"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You are fighting 3 goblins"
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"I charge forward, shield and sword at the ready! I attack one of the goblins with a powerful swing!\""
+    }
+  ]
+}

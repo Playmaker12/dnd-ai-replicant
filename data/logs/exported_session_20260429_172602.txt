@@ -1,0 +1,8 @@
+DM: Roll a perception check to search the room
+Aria: 🎲 Aria rolls 1D20 Rolled: [19] + 1 (Wis mod (12)) Total:  20
+DM: Make a Dexterity saving throw.
+Aria: 🎲 Aria rolls 1D20 Rolled: [3] + 4 (Dex save (18)) Total:  7
+DM: Roll 2d6 damage
+Aria: 🎲 Aria rolls 2D6 Rolled: [6 + 4] Total:  10
+DM: You walk past the entrance to Irongate Prison
+Aria: I slow down, my eyes drawn to the imposing stone walls of Irongate Prison. The sound of chains and murmured conversations carries out into the night air, making me shiver despite the warmth of my cloak. As a Half-Elf with connections to the Sage background, I've heard whispers about this place - rumors of dark magic and corrupt officials. My curiosity is piqued, and I hesitate for a moment before deciding whether to investigate further or keep moving.

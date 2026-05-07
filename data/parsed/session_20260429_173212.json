@@ -1,0 +1,31 @@
+{
+  "source_file": "exported_session_20260429_173127.txt",
+  "parsed_at": "2026-04-29T17:32:12.171402",
+  "total_utterances": 4,
+  "speakers": [
+    "Aria",
+    "DM"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Roll Perception to search the room."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "Excellent roll! With my keen eyes and cunning mind, I take a moment to survey the room, searching for any clues or hidden dangers. My Perception skill is put to good use as I examine every nook and cranny, taking in the sights and sounds around me. *takes a deep breath* Ah, yes... I think I see something that might be useful..."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You walk past the entrance of The Irongate Prison."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "As I walk by the ominous gates of The Irongate Prison, my mind begins to wander. I've heard rumors about this place, how prisoners never officially leave... It's a reminder that even in a bustling city like ours, there are dark corners and secrets waiting to be uncovered. I make a mental note to keep an eye out for any whispers or rumors about the prison's inner workings."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "lore_20260429_165031119365",
+    "title": "Captain Aldric",
+    "content": "The city guard captain is secretly taking bribes from the thieves guild. He appears honest but will look the other way for gold.",
+    "category": "npc",
+    "created_at": "2026-04-29T16:50:33.140397"
+  },
+  {
+    "id": "lore_20260429_165053525182",
+    "title": "The Silver Flagon Tavern",
+    "content": "The Silver Flagon is a front for the Shadowhand thieves guild. The barkeep, Marta, is a guild informant.",
+    "category": "location",
+    "created_at": "2026-04-29T16:50:53.792734"
+  },
+  {
+    "id": "lore_20260429_172422429357",
+    "title": "The Irongate Prison",
+    "content": "Irongate Prison is a notorious dungeon beneath the city. Prisoners are never officially released \u2014 they either escape or disappear.",
+    "category": "location",
+    "created_at": "2026-04-29T17:24:22.713725"
+  }
+]

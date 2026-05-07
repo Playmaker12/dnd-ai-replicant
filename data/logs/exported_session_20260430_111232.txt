@@ -1,0 +1,2 @@
+DM: Aria is badly injured and needs a healing potion now or else she might die.
+Kael: 🧪 Kael uses Health Potion on Aria! Healed: 6 HP ([1+3]+2) Aria's HP: 19/38

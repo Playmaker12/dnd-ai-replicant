@@ -1,0 +1,10 @@
+DM: 3 goblins attack you from behind.
+Aria: I swiftly move into a defensive position, using my surroundings to stay partially concealed while keeping a keen eye on the goblin attackers. I then use hand signals to discreetly communicate with my companions, indicating our best course of action and preparing for potential counterattacks.
+DM: You have no companions. They left without you.  You take 5 damage to your hp.
+Aria: I take a moment to assess the situation, my mind racing with the unexpected turn of events. I quickly glance around, taking note of any potential escape routes or advantageous positions, before deciding on a course of action.
+DM: You notice that behind you there seem to be a horse running in your direction.  It looks like you have the ability to jump on it but seems difficult to do still.
+Aria: I quickly assess the situation, weighing the risks and potential benefits of attempting to jump onto the horse. I take a few cautious steps backward, trying to gauge the distance and timing required for a successful mount, all while keeping a wary eye on the approaching goblins.
+DM: It's now or never.  You have 3 seconds before the horse has passedd you.
+Aria: I take a deep breath, focus my attention on the horse, and make a split-second decision to launch myself at it. With a burst of speed and agility, I spring into action, aiming for the horse's back as it approaches.
+DM: You land on the horse.  As you look back you notice the goblins are slowly getting smaller as they go further out in the distance.
+Aria: I take a moment to catch my breath and assess our new situation, then I turn the horse around and begin to lead it in the opposite direction from where we came. With a quick glance over my shoulder, I make sure the goblins are indeed getting smaller and farther away before focusing on finding a safe haven or a potential ally.

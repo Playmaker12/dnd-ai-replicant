@@ -1,0 +1,21 @@
+{
+  "source_file": "exported_session_20260430_111232.txt",
+  "parsed_at": "2026-04-30T11:12:36.956510",
+  "total_utterances": 2,
+  "speakers": [
+    "DM",
+    "Kael"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Aria is badly injured and needs a healing potion now or else she might die."
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\ud83e\uddea Kael uses Health Potion on Aria! Healed: 6 HP ([1+3]+2) Aria's HP: 19/38"
+    }
+  ]
+}

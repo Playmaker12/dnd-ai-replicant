@@ -1,0 +1,7 @@
+{
+  "narrative_model": "llama3",
+  "decision_model": "llama3.2:3b",
+  "embedding_model": "nomic-embed-text",
+  "narrative_temp": 0.8,
+  "decision_temp": 0.3
+}

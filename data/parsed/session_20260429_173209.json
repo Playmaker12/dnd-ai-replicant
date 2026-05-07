@@ -1,0 +1,51 @@
+{
+  "source_file": "exported_session_20260429_172602.txt",
+  "parsed_at": "2026-04-29T17:32:09.362329",
+  "total_utterances": 8,
+  "speakers": [
+    "Aria",
+    "DM"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Roll a perception check to search the room"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "\ud83c\udfb2 Aria rolls 1D20 Rolled: [19] + 1 (Wis mod (12)) Total:  20"
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Make a Dexterity saving throw."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "\ud83c\udfb2 Aria rolls 1D20 Rolled: [3] + 4 (Dex save (18)) Total:  7"
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Roll 2d6 damage"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "\ud83c\udfb2 Aria rolls 2D6 Rolled: [6 + 4] Total:  10"
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You walk past the entrance to Irongate Prison"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I slow down, my eyes drawn to the imposing stone walls of Irongate Prison. The sound of chains and murmured conversations carries out into the night air, making me shiver despite the warmth of my cloak. As a Half-Elf with connections to the Sage background, I've heard whispers about this place - rumors of dark magic and corrupt officials. My curiosity is piqued, and I hesitate for a moment before deciding whether to investigate further or keep moving."
+    }
+  ]
+}

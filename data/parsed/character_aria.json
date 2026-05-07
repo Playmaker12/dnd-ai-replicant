@@ -1,0 +1,69 @@
+{
+  "source_file": "mock_aria.pdf",
+  "name": "Aria",
+  "class": "Rogue",
+  "race": "Half-Elf",
+  "level": 5,
+  "background": "Sage",
+  "alignment": "Chaotic Good",
+  "ability_scores": {
+    "Strength": 10,
+    "Dexterity": 18,
+    "Constitution": 14,
+    "Intelligence": 16,
+    "Wisdom": 12,
+    "Charisma": 15
+  },
+  "skills": [
+    {
+      "name": "Persuasion",
+      "modifier": 6
+    },
+    {
+      "name": "Deception",
+      "modifier": 6
+    },
+    {
+      "name": "Investigation",
+      "modifier": 5
+    },
+    {
+      "name": "Stealth",
+      "modifier": 8
+    },
+    {
+      "name": "Perception",
+      "modifier": 3
+    }
+  ],
+  "features_and_traits": [
+    "Sneak Attack (3d6)",
+    "Cunning Action",
+    "Uncanny Dodge",
+    "Fey Ancestry"
+  ],
+  "spells": [],
+  "personality_traits": [
+    "I use many words when few would do."
+  ],
+  "ideals": [
+    "Knowledge is the path to power."
+  ],
+  "bonds": [
+    "My guild is my family."
+  ],
+  "flaws": [
+    "I am too curious for my own good."
+  ],
+  "inventory": {
+    "items": [],
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 0,
+      "pp": 0
+    },
+    "attunement": []
+  }
+}

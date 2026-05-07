@@ -1,0 +1,39 @@
+DM: "The rain has transitioned from a drizzle to a rhythmic drumming against your Chain Mail. As the two mercenaries flee into the treeline, the silence that follows is eerie, broken only by the roar of the gorge below. You stand alone on the Ironwood Bridge, but the 'Milestone'  of your journey is far from over. From the shadows of the far bank, a low, rhythmic thumping begins. It’s not thunder—it's the sound of heavy boots. A second wave, much larger than the first, emerges from the fog."
+
+Kael: "Let them come. My Longsword is still wet, and I’m just getting warmed up." Kael rolls his shoulders, feeling the weight of his 64 lb. equipment. "I don't care if it's a squad or an army. I’m a Soldier, and I don't yield ground."
+
+DM: "Six more hobgoblins crest the hill, led by a spellcaster draped in tattered red robes. The caster raises a staff, and the air around you begins to crackle with arcane energy. They aren't looking for a fair fight; they're looking to execute the man who tossed their captain. Roll a Wisdom Saving Throw as a wave of fear washes over the bridge."
+
+Kael: "Wisdom? That’s my weak spot. My Wisdom is 10, so a +0 modifier. Dice roll. That’s an 8. I’m feeling the pressure, but I’m too Brash and Confident  to let it stop me."
+
+DM: "The magical fear grips your heart, but your Chaotic Good  spirit fights back. You're 'Frightened' for a moment, but your Fighting Style  keeps your hands steady on your blade. The archers on the ridge notch fresh arrows. They fire! With your 16 Strength  and heavy armor, you brace yourself. One arrow clangs off your Shield, but another finds your thigh. Take 5 damage."
+
+Kael: "Down to 14 HP. I’m 'Reckless and impatient', so I’m not waiting for them to pincushion me. I’m going to use my 30 ft. speed  to close the gap to that spellcaster. I don't like magic—it feels like cheating."
+
+DM: "You rush forward, your boots skidding on the stone. The two remaining bridge guards move to intercept you with an Opportunity Attack. One misses wildly, but the other cuts deep into your side. Take 7 more damage. You’re at 7 HP. You’re looking rough, Kael."
+
+Kael: "I’ve been in worse spots in the mud of the frontline. I’m using Second Wind again—wait, I already used it this short rest. No matter. I’m using my Standard Action to Attack  the spellcaster. I need to break their concentration!"
+
+DM: "The red-robed hobgoblin sneers as you approach, chanting a defensive incantation. Roll to hit."
+
+Kael: "That’s a +5 Athletics—no, wait, I’m using the sword. +5 to hit. Dice roll. 18! That has to hit."  
+
+DM: "It hits! The caster’s magical ward shatters under the force of your 3 lb. Longsword. Roll for damage."
+
+Kael: "That’s 1d8 plus +3 Strength. I rolled a 6, so 9 damage. I follow it up with a snarl. 'Your magic is as weak as your captain!'"
+
+DM: "The caster stumbles, blood soaking their robes. The 'Frightened' condition ends as their concentration breaks. However, the four hobgoblin infantrymen have now reached you. They surround you in a circle of steel. This is a Strength Saving Throw  to keep from being grappled and thrown over the side."
+
+Kael: "My Strength Save is +5. Dice roll. 15 plus 5... 20! I dig my heels in and push back. My reputation  is on the line. I am not going into that river."
+
+DM: "You hold your ground like a titan. You’re a Level 3 Fighter, and it shows. But you’re bleeding out. The infantry prepare to strike. In the distance, you hear the sound of a horn—reinforcements? Or more enemies?"
+
+Kael: "I don't care who’s coming. I’ve got 3d10 Hit Dice  waiting for a rest I might never see. If I’m going down, I’m taking this bridge with me. I look at the infantrymen and raise my shield. 'Who's next?'"
+
+DM: "The hobgoblins hesitate. They see a Human who refuses to die, a 'hot-headed soldier'  who treats a mortal wound like a scratch. One of them looks at the empty space where their captain was and turns to run. The morale is breaking."
+
+Kael: "I’ll use my Reaction for an Opportunity Attack  on the runner! I’m not letting a single one of them report back that I’m anything less than a wall."
+
+DM: "You cut him down as he turns. The rest of the hour is a blur of steel and rain. By the time the sun begins to peek through the clouds, you are the only one left standing on the Ironwood Bridge. You are covered in grime, your Current HP  is in the single digits, but the path is clear."  
+
+Kael: "I take a deep breath, feeling the 'Glory in battle'. I pull a whetstone from my Equipment  and begin to clean my blade. I’ve got a long way to go, and I'm just getting started."

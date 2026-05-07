@@ -1,0 +1,111 @@
+{
+  "source_file": "kael_session_1.txt",
+  "parsed_at": "2026-05-05T11:11:03.923373",
+  "total_utterances": 20,
+  "speakers": [
+    "DM",
+    "Kael"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"The rain has transitioned from a drizzle to a rhythmic drumming against your Chain Mail. As the two mercenaries flee into the treeline, the silence that follows is eerie, broken only by the roar of the gorge below. You stand alone on the Ironwood Bridge, but the 'Milestone'  of your journey is far from over. From the shadows of the far bank, a low, rhythmic thumping begins. It\u2019s not thunder\u2014it's the sound of heavy boots. A second wave, much larger than the first, emerges from the fog.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"Let them come. My Longsword is still wet, and I\u2019m just getting warmed up.\" Kael rolls his shoulders, feeling the weight of his 64 lb. equipment. \"I don't care if it's a squad or an army. I\u2019m a Soldier, and I don't yield ground.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"Six more hobgoblins crest the hill, led by a spellcaster draped in tattered red robes. The caster raises a staff, and the air around you begins to crackle with arcane energy. They aren't looking for a fair fight; they're looking to execute the man who tossed their captain. Roll a Wisdom Saving Throw as a wave of fear washes over the bridge.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"Wisdom? That\u2019s my weak spot. My Wisdom is 10, so a +0 modifier. Dice roll. That\u2019s an 8. I\u2019m feeling the pressure, but I\u2019m too Brash and Confident  to let it stop me.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"The magical fear grips your heart, but your Chaotic Good  spirit fights back. You're 'Frightened' for a moment, but your Fighting Style  keeps your hands steady on your blade. The archers on the ridge notch fresh arrows. They fire! With your 16 Strength  and heavy armor, you brace yourself. One arrow clangs off your Shield, but another finds your thigh. Take 5 damage.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"Down to 14 HP. I\u2019m 'Reckless and impatient', so I\u2019m not waiting for them to pincushion me. I\u2019m going to use my 30 ft. speed  to close the gap to that spellcaster. I don't like magic\u2014it feels like cheating.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"You rush forward, your boots skidding on the stone. The two remaining bridge guards move to intercept you with an Opportunity Attack. One misses wildly, but the other cuts deep into your side. Take 7 more damage. You\u2019re at 7 HP. You\u2019re looking rough, Kael.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"I\u2019ve been in worse spots in the mud of the frontline. I\u2019m using Second Wind again\u2014wait, I already used it this short rest. No matter. I\u2019m using my Standard Action to Attack  the spellcaster. I need to break their concentration!\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"The red-robed hobgoblin sneers as you approach, chanting a defensive incantation. Roll to hit.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"That\u2019s a +5 Athletics\u2014no, wait, I\u2019m using the sword. +5 to hit. Dice roll. 18! That has to hit.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"It hits! The caster\u2019s magical ward shatters under the force of your 3 lb. Longsword. Roll for damage.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"That\u2019s 1d8 plus +3 Strength. I rolled a 6, so 9 damage. I follow it up with a snarl. 'Your magic is as weak as your captain!'\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"The caster stumbles, blood soaking their robes. The 'Frightened' condition ends as their concentration breaks. However, the four hobgoblin infantrymen have now reached you. They surround you in a circle of steel. This is a Strength Saving Throw  to keep from being grappled and thrown over the side.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"My Strength Save is +5. Dice roll. 15 plus 5... 20! I dig my heels in and push back. My reputation  is on the line. I am not going into that river.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"You hold your ground like a titan. You\u2019re a Level 3 Fighter, and it shows. But you\u2019re bleeding out. The infantry prepare to strike. In the distance, you hear the sound of a horn\u2014reinforcements? Or more enemies?\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"I don't care who\u2019s coming. I\u2019ve got 3d10 Hit Dice  waiting for a rest I might never see. If I\u2019m going down, I\u2019m taking this bridge with me. I look at the infantrymen and raise my shield. 'Who's next?'\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"The hobgoblins hesitate. They see a Human who refuses to die, a 'hot-headed soldier'  who treats a mortal wound like a scratch. One of them looks at the empty space where their captain was and turns to run. The morale is breaking.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"I\u2019ll use my Reaction for an Opportunity Attack  on the runner! I\u2019m not letting a single one of them report back that I\u2019m anything less than a wall.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "\"You cut him down as he turns. The rest of the hour is a blur of steel and rain. By the time the sun begins to peek through the clouds, you are the only one left standing on the Ironwood Bridge. You are covered in grime, your Current HP  is in the single digits, but the path is clear.\""
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\"I take a deep breath, feeling the 'Glory in battle'. I pull a whetstone from my Equipment  and begin to clean my blade. I\u2019ve got a long way to go, and I'm just getting started.\""
+    }
+  ]
+}

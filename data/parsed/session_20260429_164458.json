@@ -1,0 +1,31 @@
+{
+  "source_file": "exported_session_20260429_164419.txt",
+  "parsed_at": "2026-04-29T16:44:58.953072",
+  "total_utterances": 4,
+  "speakers": [
+    "Aria",
+    "DM"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "The goblin raises his blade for a killing blow."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "*pained gasp* Oh no... not like this... please, don't let it end like this... *struggles to maintain focus, eyes fixed on the goblin's blade*"
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "A cleric offers you a healing potion."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "*desperate voice* Oh, thank the gods... please, I'll take it... anything to stay alive just a little longer... *reaches out with shaking hands to accept the potion, eyes pleading for help*"
+    }
+  ]
+}

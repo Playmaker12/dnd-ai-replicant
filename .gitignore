@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# PyInstaller
+build/
+dist/
+
+# ChromaDB vector store (large, rebuilt automatically)
+models/chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test scripts
+tools/
+test_*.py

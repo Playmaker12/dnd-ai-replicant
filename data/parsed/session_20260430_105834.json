@@ -1,0 +1,52 @@
+{
+  "source_file": "exported_session_20260430_105829.txt",
+  "parsed_at": "2026-04-30T10:58:34.172092",
+  "total_utterances": 8,
+  "speakers": [
+    "Aria",
+    "DM",
+    "Kael"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Four goblins charge at you screaming"
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\u2694\ufe0f  Kael attacks with Longsword! Attack: d20(11) +5 = 16 Damage: [5] + 3 = 8 Slashing"
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "A wounded ally lies on the ground nearby"
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\u2694\ufe0f  Kael attacks with Longsword! Attack: d20(1) +5 = 6  \ud83d\udc80 CRITICAL MISS!"
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "A merchant refuses to tell you where the hideout is"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I take a deep breath, letting my charming half-elf features do their work as I smoothly appeal to the merchant's sense of pride and loyalty. With a disarming smile, I say, \"Come now, good sir, surely you wouldn't deny an old friend like myself the pleasure of knowing where this... 'hideout' might be located. A little information from you would go a long way in ensuring our mutual interests remain aligned.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Aria is badly injured and needs a healing potion now or else she might die."
+    },
+    {
+      "speaker": "Kael",
+      "role": "player",
+      "text": "\ud83e\uddea Kael uses Health Potion! Healed: 5 HP"
+    }
+  ]
+}

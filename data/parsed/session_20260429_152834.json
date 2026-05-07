@@ -1,0 +1,51 @@
+{
+  "source_file": "session_002.txt",
+  "parsed_at": "2026-04-29T15:28:34.597908",
+  "total_utterances": 8,
+  "speakers": [
+    "Aria",
+    "DM"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You arrive at the wizard's tower. The door is sealed with a magical glyph."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I study the glyph carefully, looking for any patterns or symbols I recognize from my studies."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You identify it as a ward of silence. It will trigger if spoken words are used nearby."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I gesture silently to my companions and use hand signals to coordinate our approach."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "A gargoyle on the rooftop stirs and looks in your direction."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I slowly press myself against the wall and remain completely still, watching it carefully."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "The gargoyle loses interest and turns away."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I exhale quietly and signal the others to move to the side entrance instead."
+    }
+  ]
+}

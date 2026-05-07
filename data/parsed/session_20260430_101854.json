@@ -1,0 +1,71 @@
+{
+  "source_file": "exported_session_20260430_101847.txt",
+  "parsed_at": "2026-04-30T10:18:54.094846",
+  "total_utterances": 12,
+  "speakers": [
+    "Aria",
+    "DM"
+  ],
+  "utterances": [
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You spot a hooded figure watching you from across the tavern"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I take a casual sip of my drink, trying to appear nonchalant while subtly glancing around the tavern to get a better sense of the situation. I'll use my Perception skill to try and gather more information about this hooded figure - what are they doing here, and do they seem suspicious?"
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Roll Perception to get a better look at them"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "With my heightened senses, I take another sip of my drink while maintaining eye contact with the hooded figure. I'll use my Cunning Action to try and subtly shift my position, allowing me to get a slightly better view without drawing attention to myself."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You make out a guild insignia under their cloak. They notice you looking and stand up."
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I slowly set my drink down, trying not to make any sudden movements that might escalate the situation. I'll use my Stealth skill to try and slip away unnoticed, hoping to avoid drawing attention to myself further. If I can get out of sight without being noticed, I'll try to position myself in a way that allows me to keep an eye on this figure while staying concealed."
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "Make a Persuasion check to signal you mean no harm"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I hold up my hands in a calming gesture, trying to appear non-threatening. I'll use my Persuasion skill to try and diffuse the situation, speaking in a calm and measured tone as I say, \"Hey, let's not make any sudden moves, okay? I'm just here for a drink and some information. No need for... unpleasantness.\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "They relax slightly and sit back down, gesturing to the empty chair across from them"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I take a deep breath and decide to play it cool. I'll use my Cunning Action to grab the empty chair and pull it out, slowly sitting down as if I'm just joining in on a friendly conversation. I'll keep my tone light and friendly, saying something like, \"Mind if I join you? Maybe we can have a chat about... mutual interests?\""
+    },
+    {
+      "speaker": "DM",
+      "role": "dm",
+      "text": "You sit down. They slide a sealed envelope across the table"
+    },
+    {
+      "speaker": "Aria",
+      "role": "player",
+      "text": "I carefully pick up the envelope, examining it for any visible markings or symbols. I'll use my Investigation skill to try and determine if there's anything unusual about this envelope, such as hidden compartments or triggers. If everything seems normal, I'll slowly open the envelope to see what's inside."
+    }
+  ]
+}

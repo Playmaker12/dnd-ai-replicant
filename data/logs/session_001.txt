@@ -1,0 +1,10 @@
+DM: You arrive at the gates of Neverwinter. The city guard eyes you suspiciously.
+Aria: I smile warmly and show my guild medallion.
+DM: The guard relaxes slightly. He asks your business in the city.
+Aria: I tell him we are scholars seeking the archive in the merchant district.
+DM: He waves you through but warns you to stay out of trouble.
+Aria: I thank him and slip him a gold coin as we pass.
+DM: Roll Persuasion.
+Aria: I rolled a 14 plus my modifier, so 19 total.
+DM: He pockets the coin and gives you a nod. You are inside the city.
+Aria: I immediately look for a place to gather information. A tavern, perhaps.

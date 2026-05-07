@@ -1,0 +1,13 @@
+ollama
+chromadb==1.5.9
+sentence-transformers
+pymupdf
+pdfplumber
+nltk
+spacy
+scikit-learn
+numpy
+pandas
+customtkinter
+pillow
+python-dotenv

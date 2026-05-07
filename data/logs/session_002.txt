@@ -1,0 +1,8 @@
+DM: You arrive at the wizard's tower. The door is sealed with a magical glyph.
+Aria: I study the glyph carefully, looking for any patterns or symbols I recognize from my studies.
+DM: You identify it as a ward of silence. It will trigger if spoken words are used nearby.
+Aria: I gesture silently to my companions and use hand signals to coordinate our approach.
+DM: A gargoyle on the rooftop stirs and looks in your direction.
+Aria: I slowly press myself against the wall and remain completely still, watching it carefully.
+DM: The gargoyle loses interest and turns away.
+Aria: I exhale quietly and signal the others to move to the side entrance instead.
