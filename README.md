@@ -72,6 +72,7 @@ Aria: I scan the room for threats.
 
 ## Project Structure
 
+```
 dnd_ai_replicant/
 ├── main.py                          # Entry point
 ├── requirements.txt
@@ -133,10 +134,8 @@ dnd_ai_replicant/
 │   └── debug_pdf_blocks.py
 │
 └── hooks/
-└── hook-runtime.py              # PyInstaller runtime hook
-
-
-
+    └── hook-runtime.py              # PyInstaller runtime hook
+```
 ---
 
 ## Adding a New Character
