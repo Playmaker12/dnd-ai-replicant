@@ -72,35 +72,70 @@ Aria: I scan the room for threats.
 
 ## Project Structure
 
-dnd_replicant/
-├── main.py                  # Entry point
+dnd_ai_replicant/
+├── main.py                          # Entry point
 ├── requirements.txt
+├── dnd_replicant.spec               # PyInstaller build spec
+├── README.md
+│
 ├── data/
-│   ├── logs/                # Session log .txt files
-│   ├── parsed/              # Parsed JSON outputs
-│   └── lore/                # World lore entries
+│   ├── logs/                        # Session log .txt files
+│   ├── parsed/                      # Parsed JSON outputs
+│   ├── lore/                        # World lore entries
+│   └── pdfs/                        # D&D Beyond character sheet PDFs
+│
 ├── core/
+│   ├── startup.py                   # Startup checks
 │   ├── parser/
-│   │   ├── log_parser.py    # Session log → JSON
-│   │   ├── pdf_parser.py    # D&D Beyond PDF → JSON
-│   │   └── session_exporter.py
+│   │   ├── log_parser.py            # Session log → JSON
+│   │   ├── pdf_parser.py            # D&D Beyond PDF → JSON
+│   │   └── session_exporter.py      # Chat log → .txt
 │   ├── memory/
-│   │   ├── memory_store.py  # ChromaDB RAG memory
-│   │   ├── lore_store.py    # World lore vector store
-│   │   └── updater.py       # Continuous learning pipeline
+│   │   ├── memory_store.py          # ChromaDB RAG memory
+│   │   ├── lore_store.py            # World lore vector store
+│   │   ├── relationship_tracker.py  # NPC relationship memory
+│   │   └── updater.py               # Continuous learning pipeline
 │   ├── personality/
-│   │   └── personality_model.py
+│   │   └── personality_model.py     # LLM personality profiling
 │   └── ai/
-│       ├── decision_engine.py
-│       ├── dice.py
-│       ├── hp_tracker.py
-│       └── session_manager.py
+│       ├── decision_engine.py       # Core inference engine
+│       ├── action_selector.py       # Agentic action selection
+│       ├── combat_tracker.py        # Weapons + attack rolls
+│       ├── dice.py                  # Dice rolling + modifiers
+│       ├── hp_tracker.py            # HP tracking
+│       ├── inventory_tracker.py     # Items + currency
+│       ├── model_config.py          # Multi-model configuration
+│       ├── passive_checks.py        # Passive perception/insight
+│       ├── session_manager.py       # Multi-character party
+│       └── spell_tracker.py         # Spell slots + known spells
+│
 ├── gui/
-│   ├── app.py               # Main GUI
-│   └── splash.py
-└── models/
-├── chroma_db/           # Vector store (auto-generated)
-└── personality_profiles/
+│   ├── app.py                       # Main GUI application
+│   ├── combat_tab.py                # Combat tracker tab
+│   ├── inventory_tab.py             # Inventory & currency tab
+│   ├── relationship_tab.py          # NPC relationships tab
+│   ├── spell_tab.py                 # Spell tracker tab
+│   └── splash.py                    # Startup handler
+│
+├── models/
+│   ├── chroma_db/                   # Vector store (auto-generated)
+│   ├── personality_profiles/        # Saved character profiles
+│   ├── hp_tracker.json              # HP state
+│   ├── spell_slots.json             # Spell slot state
+│   ├── relationships.json           # NPC relationships
+│   ├── party.json                   # Party member list
+│   ├── model_config.json            # Model settings
+│   └── subclass_config.json         # Character subclasses
+│
+├── tools/                           # Developer utilities
+│   ├── clean_memories.py
+│   ├── check_db.py
+│   └── debug_pdf_blocks.py
+│
+└── hooks/
+└── hook-runtime.py              # PyInstaller runtime hook
+
+
 
 ---
 
